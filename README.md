@@ -2,7 +2,7 @@
 
 # teleport
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/teleporter&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/teleporter&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/teleporter&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/teleporter&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/teleporter&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/teleporter&ref=main&action=deploy)
 
 Docker project for MPC nodes for Teleport bridge network.
 
@@ -17,7 +17,7 @@ Lux Teleport has the following features:
 Clone the repository on all signers.
 
 ```
-git clone https://github.com/luxfi/mpc_nodes_docker
+git clone https://github.com/luxdao/mpc_nodes_docker
 ```
 
 Install docker on your computer.
